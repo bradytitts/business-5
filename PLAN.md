@@ -111,7 +111,7 @@ Infrastructure is cheap. **Review labour and payment fees are the real costs**, 
 
 ## 6. Accounts you'll need (with steps when each phase needs them)
 
-Phase 0: **Anthropic API key**, optional PDF SDK trials (PDFix, Apryse, Adobe PDF Services).
+Phase 0: an **Anthropic API key** only if you choose the ~$5 option.
 Phase 2+: GitHub (have), Vercel, Supabase, Cloudflare (DNS + R2), Fly.io, Stripe (Invoicing + ACH), Resend (+ inbound) or Postmark, Sentry.
 
 ## 7. Open decisions for you
